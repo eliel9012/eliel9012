@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="124" viewBox="0 0 400 124" role="img" aria-labelledby="t d">
+  <title id="t">Jarvis</title>
+  <desc id="d">Voice assistant for macOS that runs entirely on the machine: Whisper, Qwen, Kokoro, RAG and MCP.</desc>
+  <style>
+  .bg { fill: #ffffff; stroke: #d0d7de; }
+  .t { fill: #0969da; font: 600 17px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+  .d { fill: #57606a; font: 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+  .m { fill: #57606a; font: 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+  .tagbg { fill: #ddf4ff; }
+  .tag { fill: #0969da; font: 600 11px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; stroke: #30363d; }
+    .t { fill: #58a6ff; }
+    .d, .m { fill: #8b949e; }
+    .tagbg { fill: #121d2f; }
+    .tag { fill: #58a6ff; }
+  }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="399" height="123" rx="10"/>
+  <text class="t" x="20" y="33">Jarvis</text>
+  <rect class="tagbg" x="313" y="17" width="67" height="22" rx="11"/>
+  <text class="tag" x="347" y="32" text-anchor="middle">Local AI</text>
+  <text class="d" x="20" y="60">Voice assistant for macOS that runs entirely on</text>
+  <text class="d" x="20" y="79">the machine: Whisper, Qwen, Kokoro, RAG and MCP.</text>
+  <circle cx="25" cy="102" r="5" fill="#f05138"/>
+  <text class="m" x="36" y="106">Swift</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="190" viewBox="0 0 860 190" role="img" aria-labelledby="t d">
+  <title id="t">Eliel Felipe Junior</title>
+  <desc id="d">Lawyer and developer: local AI, data pipelines, aviation data and retro computing.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161f31"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="860" height="190" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="860" height="190" fill="url(#g)"/>
+    <circle cx="730" cy="95" r="34" fill="none" stroke="#2f81f7" stroke-opacity="0.55"/><circle cx="730" cy="95" r="68" fill="none" stroke="#2f81f7" stroke-opacity="0.38"/><circle cx="730" cy="95" r="102" fill="none" stroke="#2f81f7" stroke-opacity="0.24"/><circle cx="730" cy="95" r="136" fill="none" stroke="#2f81f7" stroke-opacity="0.13"/>
+    <line x1="730" y1="95" x2="826" y2="-1" stroke="#2f81f7" stroke-opacity=".7" stroke-width="1.5"/>
+    <circle cx="730" cy="95" r="3" fill="#2f81f7"/>
+    <circle cx="766" cy="62" r="2.6" fill="#7ee787"/><circle cx="688" cy="128" r="2.6" fill="#7ee787"/><circle cx="802" cy="118" r="2.6" fill="#7ee787"/><circle cx="716" cy="44" r="2.6" fill="#7ee787"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="189" rx="14" fill="none" stroke="#30363d"/>
+  <text x="44" y="60" fill="#7ee787" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">~/meulab $</text>
+  <text x="44" y="104" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="700">Eliel Felipe Junior</text>
+  <text x="44" y="136" fill="#9da7b3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16">Lawyer and developer. Local AI, data with provenance, aviation and retro computing.</text>
+  <text x="44" y="162" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">Franca, Brazil</text>
+</svg>
